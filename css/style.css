@@ -48,11 +48,11 @@ body {
 	
 	text-align: center;
 	color: white;
-	font: 100px/1 'Spirax', cursive;
+	font: 150px/1 'Spirax', cursive;
 	
 	text-shadow: 0px 0px 4px rgba(255,255,255, 0.5);
 }
 
 #container p {
-	font: 12px/1.5 "Helvetica Neue", Arial, Helvetica, Geneva, sans-serif;
+	font: 20px/1.5 "Helvetica Neue", Arial, Helvetica, Geneva, sans-serif;
 }
